@@ -1,43 +1,23 @@
-# PrimeTradeAI_assignment
+# Bitcoin Market Sentiment vs Trader Performance
 
-Brief analysis project containing market data and a Jupyter notebook for exploration.
+## Objective
+Analyze the relationship between Bitcoin Fear & Greed sentiment and trader performance using Hyperliquid trading data.
 
-## Project Structure
+## Techniques Used
+- Data Cleaning
+- Feature Engineering
+- Exploratory Data Analysis
+- Statistical Hypothesis Testing
+- Correlation Analysis
+- KMeans Clustering
+- Trader Segmentation
 
-- `analysis.ipynb` — main Jupyter notebook with data exploration and analysis.
-- `data/` — CSV data files used by the notebook:
-  - `fear_greed_index.csv`
-  - `historical_data.csv`
-- `notebooks/` — additional notebooks (if any).
+## Files
+- analysis.ipynb
+- report.pdf
 
-## Data
-
-- `fear_greed_index.csv`: Fear & Greed index time series used as a sentiment feature.
-- `historical_data.csv`: Historical market data (price, volume, timestamps) used for analysis.
-
-## Requirements
-
-Install dependencies from `requirements.txt`:
-
-```bash
-pip install -r requirements.txt
-```
-
-## Usage
-
-1. Create or activate a Python environment (recommended: `python -m venv .venv`).
-2. Install dependencies (see above).
-3. Launch Jupyter and open `analysis.ipynb`:
-
-```bash
-jupyter notebook analysis.ipynb
-# or
-jupyter lab
-```
-
-The notebook contains step-by-step exploration and visualization. Re-run cells to reproduce the figures and results.
-
-## Notes
-
-- If additional packages are required by the notebook, add them to `requirements.txt` and re-install.
-- No license specified. Contact the project author for reuse terms.
+## Key Findings
+- Trading activity varies across sentiment regimes.
+- Extreme Greed produced the highest win rate.
+- Trader segmentation revealed distinct behavioral groups.
+- Top traders remained profitable across different market conditions.
